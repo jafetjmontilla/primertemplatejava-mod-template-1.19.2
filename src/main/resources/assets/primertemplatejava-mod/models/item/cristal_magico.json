@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "primertemplatejava-mod:item/cristal_magico"
+  }
+}

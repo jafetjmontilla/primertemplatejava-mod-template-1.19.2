@@ -1,5 +1,6 @@
 package com.primertemplatejava;
 
+import com.primertemplatejava.item.ModItems;
 import net.fabricmc.api.ModInitializer;
 
 import org.slf4j.Logger;
@@ -20,6 +21,8 @@ public class PrimerTemplateJavaMod implements ModInitializer {
 		// Proceed with mild caution.
 
 		LOGGER.info("Hello Fabric world!");
+
+		// Registrar todos los items del mod
+		ModItems.registerModItems();
 	}
 }
-
